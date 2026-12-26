@@ -1,0 +1,73 @@
+{
+  "source": "SisFall validation set",
+  "number_of_windows": 8,
+  "sampling_rate_hz": 50,
+  "window_shape": [
+    100,
+    6
+  ],
+  "channels": [
+    "ax",
+    "ay",
+    "az",
+    "gx",
+    "gy",
+    "gz"
+  ],
+  "normalization": "Z-score using saved model constants",
+  "input_scale": 0.27644774317741394,
+  "input_zero_point": 9,
+  "output_scale": 0.00390625,
+  "output_zero_point": -128,
+  "fall_threshold_int8": 104,
+  "selected_indices": [
+    1411,
+    208,
+    2942,
+    4439,
+    7017,
+    5273,
+    2938,
+    5913
+  ],
+  "actual_labels": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1
+  ],
+  "expected_output_int8": [
+    -128,
+    -128,
+    127,
+    127,
+    -58,
+    -127,
+    127,
+    127
+  ],
+  "expected_probabilities": [
+    0.0,
+    0.0,
+    0.99609375,
+    0.99609375,
+    0.2734375,
+    0.00390625,
+    0.99609375,
+    0.99609375
+  ],
+  "expected_predictions": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1
+  ]
+}

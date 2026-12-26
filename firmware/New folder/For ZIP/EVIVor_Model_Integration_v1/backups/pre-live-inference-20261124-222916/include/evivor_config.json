@@ -1,0 +1,52 @@
+{
+    "project": "EVIVor",
+    "model": "1D-CNN",
+    "version": "1.0",
+    "quantization": "Full INT8",
+    "static_input_shape": [
+        1,
+        100,
+        6
+    ],
+    "output_shape": [
+        1,
+        1
+    ],
+    "input_channels": [
+        "ax",
+        "ay",
+        "az",
+        "gx",
+        "gy",
+        "gz"
+    ],
+    "sampling_rate_hz": 50,
+    "window_duration_seconds": 2,
+    "normalization_mean": [
+        0.005250849295407534,
+        -0.8622376322746277,
+        -0.1442510187625885,
+        -0.6488369703292847,
+        2.306581974029541,
+        -0.3095928728580475
+    ],
+    "normalization_std": [
+        0.32679998874664307,
+        0.5369825959205627,
+        0.42019134759902954,
+        43.0513801574707,
+        33.0463752746582,
+        27.806941986083984
+    ],
+    "input_scale": 0.27644774317741394,
+    "input_zero_point": 9,
+    "output_scale": 0.00390625,
+    "output_zero_point": -128,
+    "decision_threshold": 0.90625,
+    "decision_threshold_int8": 104,
+    "model_size_bytes": 39296,
+    "training_dataset": "SisFall",
+    "training_sensor_position": "Waist",
+    "target_sensor_position": "Lower Back",
+    "validation_and_test_regression": "Identical to previous INT8 model"
+}

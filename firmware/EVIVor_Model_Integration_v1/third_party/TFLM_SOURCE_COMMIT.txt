@@ -1,0 +1,4 @@
+﻿moonshine-ai/moonshine ref: v0.1.6
+commit: d8d8fa29d05ca67441a7719e70099f9f48917a93
+Path: micro/third-party/pico-tflmicro
+

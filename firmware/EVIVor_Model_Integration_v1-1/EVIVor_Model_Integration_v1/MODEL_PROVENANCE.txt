@@ -1,0 +1,14 @@
+Model artifact: evivor_model.tflite
+Source package: EVIVor_Pico2W_Model_Package_v1.zip
+Model bytes: 39,296
+Architecture: 1D CNN, fully INT8
+Input: [1,100,6], channels ax, ay, az, gx, gy, gz
+Input quantization: scale=0.27644774317741394, zero_point=9
+Output: [1,1] INT8
+Output quantization: scale=0.00390625, zero_point=-128
+Fall threshold: output_q >= 104 (probability >= 0.90625)
+TFLite operators from Notebook cell 63: CONV_2D, EXPAND_DIMS, FULLY_CONNECTED, LOGISTIC, MAX_POOL_2D, MEAN, RESHAPE. DELEGATE is a desktop interpreter delegate entry and is not registered as a model built-in operator.
+Replay samples: eight raw X_val windows selected from SisFall validation; 4 ADL, 4 Fall.
+
+TFLM integration source: Moonshine Micro v0.1.6 pico-tflmicro subtree (third-party RP2350-oriented fork; not an official TensorFlow or Raspberry Pi release). The integration project pins this tag and fetches only micro/third-party/pico-tflmicro.
+Build status: source integration prepared; not compiled in the artifact-generation environment because Pico SDK and Arm embedded toolchain are unavailable here.

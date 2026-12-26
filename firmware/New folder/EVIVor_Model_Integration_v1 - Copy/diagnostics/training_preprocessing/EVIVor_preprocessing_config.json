@@ -1,0 +1,57 @@
+{
+  "dataset": "SisFall",
+  "source_archive": "sisfallData-main.zip",
+  "original_sampling_rate_hz": 200,
+  "target_sampling_rate_hz": 50,
+  "downsample_factor": 4,
+  "channels": [
+    "ax_g",
+    "ay_g",
+    "az_g",
+    "gx_dps",
+    "gy_dps",
+    "gz_dps"
+  ],
+  "source_columns_1_indexed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "acc_g_per_count": 0.00390625,
+  "gyro_dps_per_count": 0.06103515625,
+  "lowpass_filter": {
+    "type": "Butterworth low-pass",
+    "order": 4,
+    "cutoff_hz": 20.0,
+    "sos_coefficients": [
+      [
+        0.004824343357716228,
+        0.009648686715432456,
+        0.004824343357716228,
+        1.0,
+        -1.0485995763626117,
+        0.2961403575616696
+      ],
+      [
+        1.0,
+        2.0,
+        1.0,
+        1.0,
+        -1.3209134308194264,
+        0.6327387928852766
+      ]
+    ],
+    "implementation": "causal SOS; initialize state from first sample; decimate by factor 4"
+  },
+  "window_seconds": 2.0,
+  "window_samples": 100,
+  "fall_window_seconds_before_impact": 1.5,
+  "fall_window_seconds_after_impact": 0.5,
+  "adl_stride_seconds": 1.0,
+  "subject_split_seed": 42,
+  "split_policy": "subject-wise approximately 70/15/15; stratified by subject fall availability",
+  "mismatch_policy": "exclude folder/filename subject mismatches from initial benchmark"
+}

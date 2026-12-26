@@ -1,0 +1,3 @@
+build
+include/evivor_secrets.h
+!.vscode/*
