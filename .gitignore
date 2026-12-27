@@ -4,3 +4,6 @@
 **/__pycache__/
 *.pyc
 /artifacts/
+
+# Large generated APK builds
+artifacts/*.apk
